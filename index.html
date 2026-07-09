@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>🎮 Sala de Juegos — De a dos (¡o más!)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ PANTALLA: INICIO ============ -->
+  <section id="screen-home" class="screen active">
+    <header class="hero">
+      <h1 class="logo">🎮 Sala de Juegos</h1>
+      <p class="tagline">Minijuegos para <b>2 a 5 jugadores</b> en la misma pantalla, o jugá <b>vos contra los bots</b> 🤖</p>
+    </header>
+    <div id="games-grid" class="games-grid"></div>
+    <footer class="foot">Hecho con ❤️ — elegí un juego para empezar</footer>
+  </section>
+
+  <!-- ============ PANTALLA: CONFIGURACIÓN ============ -->
+  <section id="screen-setup" class="screen">
+    <div class="setup-card">
+      <button id="setup-back" class="btn-ghost">← Volver</button>
+      <div id="setup-title" class="setup-title"></div>
+      <div id="setup-desc" class="setup-desc"></div>
+
+      <div class="setup-row">
+        <div class="stepper-block">
+          <div class="stepper-label">🙋 Humanos</div>
+          <div class="stepper">
+            <button id="hum-minus" class="step-btn">−</button>
+            <div id="hum-count" class="step-val">2</div>
+            <button id="hum-plus" class="step-btn">+</button>
+          </div>
+        </div>
+        <div class="stepper-block">
+          <div class="stepper-label">🤖 Bots</div>
+          <div class="stepper">
+            <button id="bot-minus" class="step-btn">−</button>
+            <div id="bot-count" class="step-val">0</div>
+            <button id="bot-plus" class="step-btn">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="setup-hint" class="setup-hint"></div>
+      <div id="player-preview" class="player-preview"></div>
+
+      <button id="btn-start" class="btn-big">🚀 ¡A jugar!</button>
+    </div>
+  </section>
+
+  <!-- ============ PANTALLA: JUEGO ============ -->
+  <section id="screen-game" class="screen">
+    <div class="game-topbar">
+      <div id="game-title" class="game-title"></div>
+      <button id="btn-quit" class="btn-ghost">✖ Salir</button>
+    </div>
+    <div id="game-area" class="game-area"></div>
+  </section>
+
+  <script src="js/games.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
